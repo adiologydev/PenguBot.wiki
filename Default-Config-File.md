@@ -9,5 +9,8 @@ You may have realized by now that in order to run PenguBot v2.x you need a confi
         "mongo": {
             "url": "mongodb://IPAddress:Port",
             "database": "YourDataBaseName"
+        },
+        "keys": {
+            "bitly": "BitlyAPIKeyHere"
         }
     }
