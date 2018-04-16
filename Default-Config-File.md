@@ -11,6 +11,12 @@ You may have realized by now that in order to run PenguBot v2.x you need a confi
             "database": "YourDataBaseName"
         },
         "keys": {
-            "bitly": "BitlyAPIKeyHere"
+            "dbl": "DiscordBots.org Token",
+            "dbpw": "bots.discord.pw token",
+            "bitly": "Bit.ly Token",
+            "weeb": "Weeb.sh Token"
+    },
+        "webhooks": {
+            "guildEvent": "Web Hook Token For Guild Logging"
         }
     }
