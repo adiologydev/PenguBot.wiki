@@ -4,7 +4,8 @@ You may have realized by now that in order to run PenguBot v2.x you need a confi
         "main": {
             "version": "2.0.0",
             "token": "BotTokenHere",
-            "shards": "auto"
+            "shards": "auto",
+            "patreon": "false"
         },
         "mongo": {
             "url": "mongodb://IPAddress:Port",
@@ -15,6 +16,14 @@ You may have realized by now that in order to run PenguBot v2.x you need a confi
             "dbpw": "bots.discord.pw token",
             "bitly": "Bit.ly Token",
             "weeb": "Weeb.sh Token"
+            "weather": {
+                "darksky": "DarkSky API Key",
+                "google": "Google Geocoding API Key"
+             },
+            "music": {
+                "youtube": "YouTube Data & Analytics Key",
+                "twitch": "Twitch Developer Key"
+             }
     },
         "webhooks": {
             "guildEvent": "Web Hook Token For Guild Logging"
