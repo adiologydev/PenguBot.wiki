@@ -24,7 +24,7 @@ You may have realized by now that in order to run PenguBot v2.x you need a confi
                 "youtube": "YouTube Data & Analytics Key",
                 "twitch": "Twitch Developer Key"
              }
-    },
+        },
         "nodes": [
             { "host": "lavalink ip", "port": 3987, "region": "us-west", "password": "lavalink password" }
         ],
