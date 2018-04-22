@@ -2,7 +2,7 @@ You may have realized by now that in order to run PenguBot v2.x you need a confi
 
     {
         "main": {
-            "version": "2.0.0",
+            "version": "2.0.1",
             "token": "BotTokenHere",
             "shards": "auto",
             "patreon": "false"
@@ -25,6 +25,9 @@ You may have realized by now that in order to run PenguBot v2.x you need a confi
                 "twitch": "Twitch Developer Key"
              }
     },
+    "nodes": [
+        { "host": "lavalink ip", "port": 3987, "region": "us-west", "password": "lavalink password" }
+    ],
         "webhooks": {
             "guildEvent": "Web Hook Token For Guild Logging"
         }
