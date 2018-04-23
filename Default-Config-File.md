@@ -22,7 +22,9 @@ You may have realized by now that in order to run PenguBot v2.x you need a confi
              },
             "music": {
                 "youtube": "YouTube Data & Analytics Key",
-                "twitch": "Twitch Developer Key"
+                "twitch": "Twitch Developer Key",
+                "host": "lavalink REST API Host Address",
+                "password": "lavalink REST API Password"
              }
         },
         "nodes": [
