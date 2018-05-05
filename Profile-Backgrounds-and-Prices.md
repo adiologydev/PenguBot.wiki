@@ -3,8 +3,8 @@ Hey, glad you wanted to upgrade your profile with some fancy new Profile Backgro
 To change your background just do `p!changebg ID` and you're good to go!
 Enough talking, let's look at some backgrounds:
 
-### ID: 1
+### ID: 1 | Sunset Palms | Snowflakes: 1000
 ![ID1](https://i.imgur.com/V5HQd0F.png)
 
-### ID: 2
+### ID: 2 | Cherry Blossoms | Snowflakes: 1000
 ![ID2](https://i.imgur.com/16OiRLK.png)
