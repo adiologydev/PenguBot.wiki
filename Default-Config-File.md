@@ -7,10 +7,6 @@ You may have realized by now that in order to run PenguBot v2.x you need a confi
             "shards": "auto",
             "patreon": "false"
         },
-        "mongo": {
-            "url": "mongodb://IPAddress:Port",
-            "database": "YourDataBaseName"
-        },
         "keys": {
             "dbl": "DiscordBots.org Token",
             "dbpw": "bots.discord.pw token",
