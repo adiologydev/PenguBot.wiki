@@ -2,32 +2,60 @@ You may have realized by now that in order to run PenguBot v2.x you need a confi
 
     {
         "main": {
-            "version": "2.0.1",
-            "token": "BotTokenHere",
+            "version": "2.0.2",
+            "token": "xxxx",
             "shards": "auto",
-            "patreon": "false"
+            "patreon": false,
+            "status": false
         },
         "keys": {
-            "dbl": "DiscordBots.org Token",
-            "dbpw": "bots.discord.pw token",
-            "bitly": "Bit.ly Token",
-            "weeb": "Weeb.sh Token"
+            "sentry": "xxxx",
+            "dbl": "xxxx",
+            "dbpw": "xxxx",
+            "b4d": "xxxx",
+            "bitly": "xxxx",
+            "weeb": "xxxx",
+            "idiotic": "xxxx",
             "weather": {
-                "darksky": "DarkSky API Key",
-                "google": "Google Geocoding API Key"
-             },
+                "darksky": "xxxx",
+                "google": "xxxx"
+            },
             "music": {
-                "youtube": "YouTube Data & Analytics Key",
-                "twitch": "Twitch Developer Key",
-                "host": "lavalink REST API Host Address",
-                "password": "lavalink REST API Password",
-                "lyrics": "Genius API Key"
-             }
+                "youtube": "xxx",
+                "twitch": "xxxx",
+                "host": "xxxx",
+                "password": "xxxx",
+                "lyrics": "xxxx"
+            },
+            "games": {
+                "fortnite": "xxxx",
+                "pubg": "xxxx",
+                "crapi": "xxxx"
+            }
         },
         "nodes": [
-            { "host": "lavalink ip", "port": 3987, "region": "us-west", "password": "lavalink password" }
+            { "host": "xxxx", "port": xxxx, "region": "us-west", "password": "xxxx" },
         ],
+        "regions": {
+            "defaultRegion": "us",
+            "defaultRegions": {
+                    "asia": ["sydney", "singapore", "japan", "hongkong"],
+                    "eu": ["london", "frankfurt", "amsterdam", "russia", "eu-central", "eu-west"],
+                    "us": ["us-central", "us-west", "us-east", "us-south", "brazil"]
+            }
+        },
+        "restnode": {
+            "url": "http://xxxx:xxxx",
+            "password": "xxxx"
+        },
         "webhooks": {
-            "guildEvent": "Web Hook Token For Guild Logging"
+            "guildEvent": "---",
+            "status": "---",
+            "cleaner": "---"
+        },
+        "database": {
+            "host": "localhost",
+            "port": 28015,
+            "database": "pengubot",
         }
     }
