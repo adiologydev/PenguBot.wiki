@@ -19,3 +19,5 @@ Now let's understand what all we can integrate inside the content which makes th
 - `{userid}` or `{authorid}` - Get the Author ID of the User (i.e. 136549806079344640)
 - `{dmuser}` or `{userdm}` - Direct Message whoever executes the custom command.
 - `{usermention}`, `{user}` or `{author}` - Tag the person who executes the custom command.
+
+More Updating SOON! Stay Updated!!
