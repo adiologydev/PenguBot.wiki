@@ -1,4 +1,4 @@
-Hey everyone, in this guide I'll teach and explain to you all on how to use which tag and for what purpose in PenguBot's Custom Commands!
+Hey everyone, in this guide I'll teach and explain to you all on how to PenguBot's Custom Commands in an Advanced Way!
 
 Just to clear things up, to make a Custom Command you do `p!addcmd <CommandName> <CommandContent>`
 - Here `p!` is the prefix by which commands are triggered.
@@ -14,6 +14,8 @@ Which would return `Hey this is a test` when someone does `p!testing` on a serve
 
 Now let's understand what all we can integrate inside the content which makes this advance!
 
-- *{username}* or *{authorname}* - Will return the username of the person executing the command.
-- *{usertag}* or *{authortag}* - This will return the Tag of a person (i.e. AdityaTD#5346)
-- *{}*
+- `{username}` or `{authorname}` - Will return the username of the person executing the command.
+- `{usertag}` or `{authortag}` - This will return the Tag of a person (i.e. AdityaTD#5346)
+- `{userid}` or `{authorid}` - Get the Author ID of the User (i.e. 136549806079344640)
+- `{dmuser}` or `{userdm}` - Direct Message whoever executes the custom command.
+- `{usermention}`, `{user}` or `{author}` - Tag the person who executes the custom command.
