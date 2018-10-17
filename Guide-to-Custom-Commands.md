@@ -16,6 +16,10 @@ Which would return `Hey this is a test` when someone does `p!testing` on a serve
 
 Now let's understand what all we can integrate inside the content which makes this advance!
 
+- `{allargs}` - Get Everything that a person has written after a Custom Command in a *USABLE* format.
+- `{args}` or `{arguments}` - Whatever the person has written after the custom command in an *Array* format.
+- `{roleadd:RoleName/ID}` or `{addrole:RoleName/ID}` - Give the person executing the command a role if bot has permissions.
+- `{roleremove:RoleName/ID}` or `{removerole:RoleName/ID}` - Takes away an existing role from the command executor.
 - `{username}` or `{authorname}` - Will return the username of the person executing the command.
 - `{usertag}` or `{authortag}` - This will return the Tag of a person (i.e. AdityaTD#5346)
 - `{userid}` or `{authorid}` - Get the Author ID of the User (i.e. 136549806079344640)
