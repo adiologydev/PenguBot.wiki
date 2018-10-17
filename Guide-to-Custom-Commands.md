@@ -21,5 +21,8 @@ Now let's understand what all we can integrate inside the content which makes th
 - `{userid}` or `{authorid}` - Get the Author ID of the User (i.e. 136549806079344640)
 - `{dmuser}` or `{userdm}` - Direct Message whoever executes the custom command.
 - `{usermention}`, `{user}` or `{author}` - Tag the person who executes the custom command.
+- `{server}`, `{servername}`, `{guild}` or `{guildname}` - To get Guild/Server's Name
+- `{serverid} or `{guildid}` - Gives you the Guild/Server's ID
+- `{servercount}`, `{membercount}` or `{guildcount}` - Get how many members there are in your guild/server.
 
 More Updating SOON! Stay Updated!!
