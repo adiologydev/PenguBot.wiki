@@ -1,0 +1,19 @@
+Hey everyone, in this guide I'll teach and explain to you all on how to use which tag and for what purpose in PenguBot's Custom Commands!
+
+Just to clear things up, to make a Custom Command you do `p!addcmd <CommandName> <CommandContent>`
+- Here `p!` is the prefix by which commands are triggered.
+- `<CommandName>` is the name of the trigger by which the command would be triggered.
+- `<CommandContent>` would be the content which will contain all the tags and message you'd display.
+
+Now let's get started! Everything I tell here can be included inside `<CommandContent>`
+`<CommandContent>` is just a placeholder for a message. It does not need to be written as is, it's empty and the `<>` suggest that they are required in order to use the command also `CommandContent` is just the message which would be returned when a Custom Commands will be executed.
+
+Now let's see an example of a very basic Custom Command:
+- `p!addcmd testing Hey this is a test`
+Which would return `Hey this is a test` when someone does `p!testing` on a server.
+
+Now let's understand what all we can integrate inside the content which makes this advance!
+
+- *{username}* or *{authorname}* - Will return the username of the person executing the command.
+- *{usertag}* or *{authortag}* - This will return the Tag of a person (i.e. AdityaTD#5346)
+- *{}*
