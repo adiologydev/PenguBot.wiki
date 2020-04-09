@@ -1,3 +1,0 @@
-You may have realized by now that in order to run PenguBot v2.x you need a config.json file. Below is an empty config.json file which you need to fill with correct information to be able to run the bot. The file should go in the root directory where package.json exists.
-
-    COMING SOON
